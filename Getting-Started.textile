@@ -1,6 +1,10 @@
-To enable HTML5 video tags in all major browsers, simply paste the following code into the &lt;head&gt; of your document:
+All it takes is three simple steps to enable HTML5 video and audio tags in all major browsers!
 
-bc. <script src="http://html5media.googlecode.com/svn/trunk/src/html5media.min.js"></script>
+# Download the and unzip the latest html5media build from the "html5media download area":http://github.com/etianen/html5media/downloads.
+# Upload the contents of the unpacked @html5media/@folder to your webserver. Be sure to keep all the bundled files together in the same folder.
+# Add the following snippet the to @<head>@ of your document:
+
+bc. <script src="/path/to/your/html5media.min.js"></script>
 
 h2. Video tag syntax
 
