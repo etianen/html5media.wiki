@@ -1,6 +1,6 @@
 The html5media project comes bundled with "Flowplayer":http://flowplayer.org, an open source Flash video and audio player. We chose this player because it does a very good job of emulating a HTML5 video tag.
 
-There are times when you might want to customise the appearance or behaviour of the fallback Flash player, or even use a different Flash player entirely. In this case, simply insert the following code underneath your html5media declaration:
+There are times when you might want to use a different Flash player entirely. In this case, simply insert the following code underneath your html5media declaration:
 
 bc. <script>
     html5media.createFallback = function(tagName, element) {
