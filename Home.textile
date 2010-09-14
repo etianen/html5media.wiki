@@ -2,19 +2,27 @@ HTML5 video and audio tags make embedding media into documents as easy as embedd
 
 h2. Enabling video and tags in all major browsers
 
-To enable HTML5 video and audio tags in all major browsers, simply paste the following code into the @<head>@ of your document:
+All it takes is three simple steps to enable HTML5 video and audio tags in all major browsers!
 
-bc. <script src="http://html5media.googlecode.com/svn/trunk/src/html5media.min.js"></script>
+# Download the and unzip the latest html5media build from the "html5media download area:"http://github.com/etianen/html5media/downloads.
+# Upload the contents of the unpacked @html5media/@folder to your webserver. Be sure to keep all the bundled files together in the same folder.
+# Add the following snippet the to @<head>@ of your document:
 
-This will allow you to embed video and audio into your document using the following easy syntax:
+bc. <script src="/path/to/your/html5media.min.js"></script>
+
+You can see this code in action on the "html5media demo site":http://etianen.github.com/html5media/
+
+Please read our [[Getting Started]] guide for more information.
+
+h2. Using HTML5 video and audio
+
+HTML5 allows you to embed video and audio into your document using the following easy syntax:
 
 bc.. <video src="video.mp4" width="320" height="240" controls preload></video>
 
 <audio src="audio.mp3" controls preload></audio>
 
-p. You can see this code in action at: "http://static.etianen.com/html5media/":http://static.etianen.com/html5media/.
-
-Please read our [[Getting Started]] guide for more information.
+p. Find out more about HTML5 on the "Dive Into HTML5 video page":http://diveintohtml5.org/video.html
 
 h2. Help! My file won't play!
 
