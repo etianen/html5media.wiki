@@ -1,8 +1,8 @@
-HTML5 video and audio tags make embedding media into documents as easy as embedding an image. All it takes is a single &lt;video&gt; or &lt;audio&gt; tag. Unfortunately, not all browsers natively support these HTML5 tags.
+HTML5 video and audio tags make embedding media into documents as easy as embedding an image. All it takes is a single @<video>@ or @<audio>@ tag. Unfortunately, not all browsers natively support these HTML5 tags.
 
 h2. Enabling video and tags in all major browsers
 
-To enable HTML5 video and audio tags in all major browsers, simply paste the following code into the &lt;head&gt; of your document:
+To enable HTML5 video and audio tags in all major browsers, simply paste the following code into the @<head>@ of your document:
 
 bc. <script src="http://html5media.googlecode.com/svn/trunk/src/html5media.min.js"></script>
 
