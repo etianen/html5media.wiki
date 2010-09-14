@@ -14,7 +14,7 @@ Due to a bug in Flowplayer, audio tags will currently ignore the preload attribu
 
 h2. Missing poster images
 
-If you specify a poster image for a video that doesn't exist on the server, the Flash video player will fail to play the video. Native HTML5 video players, on the other hand, will just ignore the missing poster image and work as normal. 
+If you specify a poster image that doesn't exist, the Flash video player will fail to play the video. Native HTML5 video players, on the other hand, will just ignore the invalid poster image and work as normal. 
 
 Please see [[Poster Images]] for more information.
 
