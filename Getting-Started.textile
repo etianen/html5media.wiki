@@ -1,7 +1,7 @@
 All it takes is three simple steps to enable HTML5 video and audio tags in all major browsers!
 
 # Download the and unzip the latest html5media build from the "html5media download area":http://github.com/etianen/html5media/downloads.
-# Upload the contents of the unpacked @html5media/@folder to your webserver. Be sure to keep all the bundled files together in the same folder.
+# Upload the contents of the unpacked @html5media/@ folder to your webserver. Be sure to keep all the bundled files together in the same folder.
 # Add the following snippet the to @<head>@ of your document:
 
 bc. <script src="/path/to/your/html5media.min.js"></script>
