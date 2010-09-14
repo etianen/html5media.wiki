@@ -33,6 +33,6 @@ They can be customised using the controls, preload, autoplay and loop attributes
 
 h2. Styling video and audio tags
 
-It is important not to directly style the video and audio tags in your document using CSS. This is because browsers that do not support these tags will have them replaced by a [Flash video player](http://flowplayer.org).
+It is important not to directly style the video and audio tags in your document using CSS. This is because browsers that do not support these tags will have them replaced by a "Flash video player":http://flowplayer.org.
 
 To style your video and audio tags using CSS, simply assign them a class or an id, and attach CSS style rules to that. The replacement Flash player will have the same id and class as the original tag, so will pick up the same style rules.
