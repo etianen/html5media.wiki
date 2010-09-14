@@ -4,6 +4,8 @@ bc. <video src="video.mp4" width="320" height="240" poster="image.jpg" controls 
 
 For consistent behaviour between browsers, the poster image should be taken from the first frame of the video.
 
+*Important:* If you specify a poster image that does not exist, the Flash fallback will fail to play the video. Always ensure that your poster attribute points to a valid image file!
+
 h2. What do you mean, consistant behaviour?
 
 Unfortunately, different browsers interpret the poster attribute in different ways. Firefox and Opera will show this image to the user until they press the play button, whereas Chrome and Safari will instantly replace the image with the first frame of the video as it loads.
