@@ -14,10 +14,10 @@ bc.. <video src="video.mp4" width="320" height="240" controls preload></video>
 
 p. You can see this code in action at: "http://static.etianen.com/html5media/":http://static.etianen.com/html5media/.
 
-Please read our [[GettingStarted]] guide for more information.
+Please read our [[Getting Started]] guide for more information.
 
 h2. Help! My file won't play!
 
-It's probably encoded incorrectly. Videos should always be saved as h.264 (mp4), or Theora (ogv) files. Find out more on our [[VideoFormats]] page.
+It's probably encoded incorrectly. Videos should always be saved as h.264 (mp4), or Theora (ogv) files. Find out more on our [[Video Formats]] page.
 
 Audio files should be saved as mp3, AAC (m4a) or Vorbis (ogg).
