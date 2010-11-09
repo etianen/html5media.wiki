@@ -8,6 +8,8 @@ All it takes is three simple steps to enable HTML5 video and audio tags in all m
 </li>
 </ol>
 
+You can see this code in action on the "html5media demo site":http://etianen.github.com/html5media/
+
 h2. Video tag syntax
 
 HTML5 video tags can be embedded using the following syntax:
