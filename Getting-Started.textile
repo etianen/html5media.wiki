@@ -42,3 +42,9 @@ h2. Styling video and audio tags
 It is important not to directly style the video and audio tags in your document using CSS. This is because browsers that do not support these tags will have them replaced by a "Flash video player":http://flowplayer.org.
 
 To style your video and audio tags using CSS, simply assign them a class or an id, and attach CSS style rules to that. The replacement Flash player will have the same id and class as the original tag, so will pick up the same style rules.
+
+h2. Help! My file won't play!
+
+It's probably encoded incorrectly. Videos should always be saved as h.264 (mp4), or Theora (ogv) files. Find out more on our [[Video Formats]] page.
+
+Audio files should be saved as mp3, AAC (m4a) or Vorbis (ogg).
