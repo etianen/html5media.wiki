@@ -32,7 +32,7 @@ You can convert your h.264 files to Theora using the following free tool:
 
 h2. Help! Android won't play my MP4 video!
 
-Android has a number of major bugs in it's HTML5 video implementation. You have to be very careful with how you encode your video, and absolutely must not provide a Theora fallback. To encode your video correctly, use "Handbrake":http://handbrake.fr/ and check the 'web optimized' option.
+Android has a number of major bugs in it's HTML5 video implementation. You have to be very careful with how you encode your video, and absolutely *must not* provide a Theora fallback. To encode your video correctly, use "Handbrake":http://handbrake.fr/ and check the 'web optimized' option.
 
 h2. Help! Firefox won't play my Theora video!
 
