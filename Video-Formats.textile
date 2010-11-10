@@ -28,9 +28,11 @@ You can convert your h.264 files to Theora using the following free tool:
 
 * "Firefogg":http://firefogg.org/
 
+*Important:* Android phones have a bug in their HTML5 player that means they cannot play your video if you provide an OGV version. Please see [[Known Limitations]] for more information.
+
 h2. Help! Android won't play my MP4 video!
 
-Android has a number of major bugs in it's HTML5 video implementation. If you've included a <code>type</code> attribute in your <code><source/></code> elements, then Android won't be able to play them. Just use the syntax shown in the above example, and it should all just work.
+Android has a number of major bugs in it's HTML5 video implementation. You have to be very careful with how you encode your video, and absolutely must not provide a Theora fallback. To encode your video correctly, use "Handbrake":http://handbrake.fr/ and check the 'web optimized' option.
 
 h2. Help! Firefox won't play my Theora video!
 
