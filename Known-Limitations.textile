@@ -23,3 +23,7 @@ h2. No support for scripting
 Because some browsers will have their video and audio tags replaced with Flash players, if you try to call "HTMLMediaElement":http://www.whatwg.org/specs/web-apps/current-work/multipage/video.html#htmlmediaelement javascript methods on the video tag then it won't work in all browsers.
 
 It would be lovely if html5media could set up these fallback Flash players with an emulated javascript API. Maybe one day I'll do just this. Until then, I'm just a human, and have to sleep sometimes!
+
+h2. Bugs in Android OS
+
+Android OS has a number of major bugs in it's HTML5 video implementation. To make your video play on Android, encode it using "Handbrake":http://handbrake.fr/ and check the 'web optimized' option. You also cannot provide a Theora fallback, unfortunately, as this will confuse and crash the Android HTML5 player.
