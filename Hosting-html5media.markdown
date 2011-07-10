@@ -22,8 +22,8 @@ that you can use instead.
 Hosting your own copy of html5media
 -----------------------------------
 
-If you'd rather host everything yourself, then no worries. It makes our life easier too,
-and places less work on our servers. You can download a pre-built copy of html5media
+If you'd rather just host everything yourself, no worries. It makes our life easier too,
+and places less strain on our servers. You can download a pre-built copy of html5media
 from the [project downloads area].
 
 [project downloads area]: https://github.com/etianen/html5media/downloads
@@ -33,7 +33,7 @@ and everything should Just Work.
 
 If you're feeling adventurous, then you can also check out a copy of the html5media
 GitHub repository and build your own version. Instructions for [building html5media]
-are included in the repository in a file called BUILDING.markdown.
+are included in the repository, in a file called BUILDING.markdown.
 
 
 [building html5media]: https://github.com/etianen/html5media/blob/master/BUILDING.markdown
