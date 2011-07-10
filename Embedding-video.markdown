@@ -9,8 +9,8 @@ You can embed video into your page using the following code.
 Providing a poster image
 ------------------------
 
-Videos are big, and can sometimes take a long time to load. To give your user's something
-to look at while their video downloads, it's best to supply a *poster image*. This poster
+Videos are big, and can sometimes take a long time to load. To give your users something
+to look at while their video downloads, it's best to supply a *poster image*. This
 image will be displayed while the video is loading.
 
 You can add a poster image to your video using the code below.
@@ -24,7 +24,7 @@ Providing open-source alternatives
 The above code snippet will work in every major browser. However, many open-source
 browsers do no recognise MP4 files, and so will be forced to use a Flash plugin
 rather than their native player. To allow as many people as possible to use their
-native HTML5 player, it's a good idea to provide another version of your video
+built-in HTML5 player, it's a good idea to provide another version of your video
 using an open-source codec.
 
 To do this, first download and install a copy of the excellent [Miro video converter].
@@ -99,21 +99,21 @@ Instructions on how to set up mimetypes for windows servers can be found here fo
 [IIS7]: http://technet.microsoft.com/en-us/library/cc725608(v=ws.10).aspx
 
 
-**Step 2: Check your Flash security settings***
+**Step 2: Check your Flash security settings**
 
-If you're having problems getting your files to work locally, make sure you go to the [Flash Security Settings]
+If you're having problems getting your videos to work locally, make sure you go to the [Flash Security Settings]
 page and add your working directory.
 
 [Flash Security Settings]: http://www.macromedia.com/support/documentation/en/flashplayer/help/settings_manager04.html
 
 
-**Step 3: Check your video encoding***
+**Step 3: Check your video encoding**
 
 Some MP4 files are a bit weird, and won't play properly on the web. You can generally fix this by re-encoding your video
-using [Miro video converter] using the **MP4** option.
+with [Miro video converter], using the **MP4** option.
 
 
-**Step 4: Ask for help!***
+**Step 4: Ask for help!**
 
 Sometimes nothing works. It's okay, the html5media project has it's own mailing list, where a friendly
 developer will be happy to help you out. Just send an email to [html5media@googlegroups.com], and
