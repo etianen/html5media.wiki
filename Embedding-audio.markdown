@@ -34,13 +34,13 @@ Audio hosting is tricky, and it's hard to get right first time. Here are a few s
 steps to get things running smoothly.
 
 
-**Step 1: Check your audio encoding***
+**Step 1: Check your audio encoding**
 
 Some MP3 files are a bit weird, and won't play properly on the web. You can generally fix this by re-encoding your video
 using [media.io] using the **MP3** option.
 
 
-**Step 4: Ask for help!***
+**Step 4: Ask for help!**
 
 Sometimes nothing works. It's okay, the html5media project has it's own mailing list, where a friendly
 developer will be happy to help you out. Just send an email to [html5media@googlegroups.com], and
