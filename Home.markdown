@@ -43,6 +43,6 @@ For more information and troubleshooting, please visit the [audio wiki page].
 More information
 ----------------
 
-*    [Embedding video](https://github.com/etianen/html5media/embedding-video)
-*    [Embedding audio](https://github.com/etianen/html5media/embedding-audio)
-*    [Hosting html5media](https://github.com/etianen/html5media/hosting)
+*    [Embedding video](https://github.com/etianen/html5media/wiki/embedding-video)
+*    [Embedding audio](https://github.com/etianen/html5media/wiki/embedding-audio)
+*    [Hosting html5media](https://github.com/etianen/html5media/wiki/hosting-html5media)
