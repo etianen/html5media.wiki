@@ -2,7 +2,7 @@ Hosting html5media
 ==================
 
 The instructions for using html5media involve linking to a file that is hosted on the
-html5media Content Delivery Network. This generally gives the best experience for
+html5media Content Delivery Network (CDN). This generally gives the best experience for
 your users, as it means they get to download the files from a location that's close
 to them.
 
