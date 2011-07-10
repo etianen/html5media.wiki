@@ -28,6 +28,9 @@ from the [project downloads area].
 
 [project downloads area]: https://github.com/etianen/html5media/downloads
 
+Just make sure that you keep all the html5media files together in their own directory,
+and everything should Just Work.
+
 If you're feeling adventurous, then you can also check out a copy of the html5media
 GitHub repository and build your own version. Instructions for [building html5media]
 are included in the repository in a file called BUILDING.markdown.
