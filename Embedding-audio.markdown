@@ -37,7 +37,7 @@ steps to get things running smoothly.
 **Step 1: Check your audio encoding**
 
 Some MP3 files are a bit weird, and won't play properly on the web. You can generally fix this by re-encoding your video
-using [media.io] using the **MP3** option.
+with [media.io] using the **MP3** option.
 
 
 **Step 4: Ask for help!**
