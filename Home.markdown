@@ -1,0 +1,48 @@
+HTML5 video was meant to be this easy
+=====================================
+
+All it takes is a single line of code to make HTML5 video and audio tags work
+in all major browsers.
+
+
+How to enable video and audio tags in all major browsers
+--------------------------------------------------------
+
+To make HTML5 video and audio tags work in all major browsers, simply add the
+following line of code somewhere in the `<head>` of your document.
+
+    <script src="http://api.html5media.info/1.1.4/html5media.min.js"></script>
+    
+That's it! There is no second step!
+
+    
+How to embed video
+------------------
+
+You can embed video into your page using the following code.
+
+    <video src="video.mp4" width="320" height="200" controls preload></video>
+
+For more information and troubleshooting, please visit the [video wiki page].
+
+[video wiki page]: https://github.com/etianen/html5media/wiki/video
+    
+    
+How to embed audio
+------------------
+
+You can embed audio into your page using the following code.
+
+    <audio src="audio.mp3" controls preload></audio>
+
+For more information and troubleshooting, please visit the [audio wiki page].
+
+[audio wiki page]: https://github.com/etianen/html5media/wiki/audio
+
+
+More information
+----------------
+
+*    [Embedding video](https://github.com/etianen/html5media/embedding-video)
+*    [Embedding audio](https://github.com/etianen/html5media/embedding-audio)
+*    [Hosting html5media](https://github.com/etianen/html5media/hosting)
