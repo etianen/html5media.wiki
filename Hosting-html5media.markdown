@@ -14,7 +14,7 @@ Serving html5media over a secure connection
 
 If your page is being served over HTTPS, then linking to html5media will cause security
 warnings in some browser. Don't worry, there's an alternative secure link for html5media
-that you can use instead!
+that you can use instead.
 
     <script src="https://html5media.appspot.com/1.1.4/html5media.min.js"></script>
     
