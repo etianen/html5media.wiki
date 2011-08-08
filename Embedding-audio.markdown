@@ -24,7 +24,7 @@ You can then link to both the MP3 and the the OGG file using the code below.
     <audio controls preload> 
         <source src="audio.mp3"></source> 
         <source src="audio.ogg"></source> 
-    </video>
+    </audio>
     
     
 Help! My audio won't play!
