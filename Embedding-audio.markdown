@@ -3,7 +3,7 @@ Embedding audio
 
 You can embed audio into your page using the following code.
 
-    <audio src="audio.mp3" controls preload></video>
+    <audio src="audio.mp3" controls preload></audio>
     
     
 Providing an open-source alternative
