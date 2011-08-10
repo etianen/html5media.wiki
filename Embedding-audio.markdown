@@ -3,7 +3,9 @@ Embedding audio
 
 You can embed audio into your page using the following code.
 
-    <audio src="audio.mp3" controls preload></audio>
+```html
+<audio src="audio.mp3" controls preload></audio>
+```
     
     
 Providing an open-source alternative
@@ -21,10 +23,12 @@ to download.
 
 You can then link to both the MP3 and the the OGG file using the code below.
 
-    <audio controls preload> 
-        <source src="audio.mp3"></source> 
-        <source src="audio.ogg"></source> 
-    </audio>
+```html
+<audio controls preload> 
+    <source src="audio.mp3"></source> 
+    <source src="audio.ogg"></source> 
+</audio>
+```
     
     
 Help! My audio won't play!
