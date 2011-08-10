@@ -54,8 +54,8 @@ To do this, first use your copy of [Miro video converter] to create a new versio
 using the **iPhone** option. You can then link to this video using the code below:
 
     <video width="618" height="347" controls preload> 
-        <source src="video.mp4" media="only screen and (min-device-width: 480px)"></source>
-        <source src="video.iphone.mp4" media="only screen and (max-device-width: 480px)"></source>
+        <source src="video.mp4" media="only screen and (min-device-width: 960px)"></source>
+        <source src="video.iphone.mp4" media="only screen and (max-device-width: 960px)"></source>
     </video>
     
 
@@ -69,8 +69,8 @@ By following the steps above, you should have already created your poster image 
 videos. You can combine them all together using the following code.
 
     <video poster="poster.jpg" width="618" height="347" controls preload> 
-        <source src="video.mp4" media="only screen and (min-device-width: 480px)"></source> 
-        <source src="video.iphone.mp4" media="only screen and (max-device-width: 480px)"></source> 
+        <source src="video.mp4" media="only screen and (min-device-width: 960px)"></source> 
+        <source src="video.iphone.mp4" media="only screen and (max-device-width: 960px)"></source> 
         <source src="video.ogv"></source> 
     </video>
     
