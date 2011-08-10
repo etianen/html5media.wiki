@@ -3,7 +3,9 @@ Embedding video
 
 You can embed video into your page using the following code.
 
-    <video src="video.mp4" width="320" height="200" controls preload></video>
+```html
+<video src="video.mp4" width="320" height="200" controls preload></video>
+```
 
 
 Providing a poster image
@@ -15,7 +17,9 @@ image will be displayed while the video is loading.
 
 You can add a poster image to your video using the code below.
 
-    <video src="video.mp4" poster="poster.jpg" width="320" height="200" controls preload></video>
+```html
+<video src="video.mp4" poster="poster.jpg" width="320" height="200" controls preload></video>
+```
     
     
 Providing open-source alternatives
@@ -35,10 +39,12 @@ Of the two options, WebM is probably the better choice.
 You can then link to both the MP4 and the the open-source video using the code below
 (we're using a WebM file as an example here).
 
-    <video width="320" height="200" controls preload> 
-        <source src="video.mp4"></source> 
-        <source src="video.webm"></source> 
-    </video>
+```html
+<video width="320" height="200" controls preload> 
+    <source src="video.mp4"></source> 
+    <source src="video.webm"></source> 
+</video>
+```
     
     
 Providing a version for mobile phones
@@ -53,10 +59,12 @@ to provide a lower-resolution version of the video that only mobile phones will 
 To do this, first use your copy of [Miro video converter] to create a new version of your video
 using the **iPhone** option. You can then link to this video using the code below:
 
-    <video width="618" height="347" controls preload> 
-        <source src="video.mp4" media="only screen and (min-device-width: 960px)"></source>
-        <source src="video.iphone.mp4" media="only screen and (max-device-width: 960px)"></source>
-    </video>
+```html
+<video width="618" height="347" controls preload> 
+    <source src="video.mp4" media="only screen and (min-device-width: 960px)"></source>
+    <source src="video.iphone.mp4" media="only screen and (max-device-width: 960px)"></source>
+</video>
+```
     
 
 Putting it all together
@@ -68,11 +76,13 @@ with a poster image, and two alternative versions of your video (one for mobile,
 By following the steps above, you should have already created your poster image and the two alternative
 videos. You can combine them all together using the following code.
 
-    <video poster="poster.jpg" width="618" height="347" controls preload> 
-        <source src="video.mp4" media="only screen and (min-device-width: 960px)"></source> 
-        <source src="video.iphone.mp4" media="only screen and (max-device-width: 960px)"></source> 
-        <source src="video.ogv"></source> 
-    </video>
+```html
+<video poster="poster.jpg" width="618" height="347" controls preload> 
+    <source src="video.mp4" media="only screen and (min-device-width: 960px)"></source> 
+    <source src="video.iphone.mp4" media="only screen and (max-device-width: 960px)"></source> 
+    <source src="video.ogv"></source> 
+</video>
+```
     
     
 Help! My video won't play!
