@@ -44,7 +44,7 @@ Some MP3 files are a bit weird, and won't play properly on the web. You can gene
 with [media.io] using the **MP3** option.
 
 
-**Step 4: Ask for help!**
+**Step 2: Ask for help!**
 
 Sometimes nothing works. It's okay, the html5media project has it's own mailing list, where a friendly
 developer will be happy to help you out. Just send an email to [html5media@googlegroups.com], and
