@@ -1,17 +1,17 @@
 html5media API
 ==============
 
-For complex use cases, html5media provides a simple API to allow additional customization and control.
+For complex use cases, html5media provides an API to allow additional customization and control.
 
-In all cases, place any references to the html5media API in a separate &lt;script&gt; tag in the &lt;head&gt;, after
-the html5media &lt;script&gt;.
+In all cases, place any references to the html5media API in a separate &lt;script&gt; tag in the &lt;head&gt;
+of your document, after the html5media &lt;script&gt; tag.
 
 
 Custom flowplayer.swf
 ---------------------
 
 html5media uses the open-source version of [Flowplayer](http://flowplayer.org/) as a fallback flash player.
-If you've got your own commercial license for Flowplayer, with your own custom branding, that you'd like to
+If you've got your own commercial license for Flowplayer that you'd like to
 use instead, then you can specify alternate versions of the Flowplayer SWF files to use instead of the bundled
 ones.
 
@@ -24,8 +24,8 @@ html5media.flowplayerControlsSwf = "/path/to/your/flowplayer.controls.swf";
 Forcing the flash fallback
 --------------------------
 
-Normally, html5media will only use the flash fallback when the browser cannot use a native player. Sometimes,
-however, you might want to force the flash fallback if a particular browser has a buggy html5 implementation.
+Normally, html5media will only use the flash fallback when the browser cannot use a native player. It's possible
+to force html5media to use the flash fallback globally, or for a specific browser or element.
 
 As a simple case, the following code will force the fallback for all elements in all browsers.
 
