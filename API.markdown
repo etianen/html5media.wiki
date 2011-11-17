@@ -41,7 +41,7 @@ As another example, the following code will only force the fallback for Internet
 html5media.forceFallback = function(tagName, element) {
     return $.browser.msie; // Use jQuery to detect Internet Explorer.
 }
-``` 
+```
 
 
 Dynamically generated script tags
