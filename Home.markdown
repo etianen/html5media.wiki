@@ -52,3 +52,4 @@ More information
 *    [Embedding video](https://github.com/etianen/html5media/wiki/embedding-video)
 *    [Embedding audio](https://github.com/etianen/html5media/wiki/embedding-audio)
 *    [Hosting html5media](https://github.com/etianen/html5media/wiki/hosting-html5media)
+*    [html5media API](https://github.com/etianen/html5media/wiki/api)
