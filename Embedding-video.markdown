@@ -33,7 +33,7 @@ using an open-source codec.
 
 To do this, first download and install a copy of the excellent [Miro video converter].
 
-Using Miro, create a new version of your video using either the **WebM** or **Theoa** option.
+Using Miro, create a new version of your video using either the **WebM** or **Theora** option.
 Of the two options, WebM is probably the better choice.
 
 You can then link to both the MP4 and the the open-source video using the code below
