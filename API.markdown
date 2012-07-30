@@ -20,6 +20,22 @@ html5media.flowplayerControlsSwf = "/path/to/your/flowplayer.controls.swf";
 ```
 
 
+Custom flowplayer configuration
+-------------------------------
+
+html5media provides a hook to customise the Flowplayer configuration. You can edit the default flowplayer configuration by defining the following function:
+
+```js
+/**
+ * This callback should return the updated Flowplayer configuration.
+ * The default implementation leaves the generated configuration intact.
+ */
+html5media.configureFlowplayer = function(element, config) {
+    return config;
+}
+```
+
+
 Forcing the flash fallback
 --------------------------
 
