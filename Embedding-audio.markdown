@@ -38,13 +38,29 @@ Audio hosting is tricky, and it's hard to get right first time. Here are a few s
 steps to get things running smoothly.
 
 
-**Step 1: Check your audio encoding**
+**Step 1: Check your server settings**
+
+To play correctly in Firefox, your server needs to be sending video files using the correct mimetype.
+To ensure that your server is playing nicely, create a file called `.htaccess` in the root of your
+site, and add the following lines:
+
+    AddType audio/mpeg .mp3
+    AddType audio/ogg .ogg
+    
+If you're not using Apache to serve your files, then the above settings have to be altered slightly.
+Instructions on how to set up mimetypes for windows servers can be found here for [IIS6] and [IIS7].
+
+[IIS6]: http://www.microsoft.com/technet/prodtechnol/windowsserver2003/library/IIS/eb5556e2-f6e1-4871-b9ca-b8cf6f9c8134.mspx
+[IIS7]: http://technet.microsoft.com/en-us/library/cc725608(v=ws.10).aspx
+
+
+**Step 2: Check your audio encoding**
 
 Some MP3 files are a bit weird, and won't play properly on the web. You can generally fix this by re-encoding your video
 with [media.io] using the **MP3** option.
 
 
-**Step 2: Ask for help!**
+**Step 3: Ask for help!**
 
 Sometimes nothing works. It's okay, the html5media project has it's own mailing list, where a friendly
 developer will be happy to help you out. Just send an email to [html5media@googlegroups.com], and
