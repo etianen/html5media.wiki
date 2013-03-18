@@ -34,7 +34,7 @@ You can then link to both the MP3 and the the OGG file using the code below.
 Help! My audio won't play!
 --------------------------
 
-Audio hosting is tricky, and it's hard to get right first time. Here are a few simple troubleshooting
+Audio [http://www.exclusiveaudio.ie/homecinema home cinema] hosting is tricky, and it's hard to get right first time. Here are a few simple troubleshooting
 steps to get things running smoothly.
 
 
