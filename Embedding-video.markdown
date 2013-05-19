@@ -61,8 +61,8 @@ using the **iPhone** option. You can then link to this video using the code belo
 
 ```html
 <video width="618" height="347" controls preload> 
-    <source src="video.mp4" media="only screen and (min-device-width: 960px)"></source>
-    <source src="video.iphone.mp4" media="only screen and (max-device-width: 960px)"></source>
+    <source src="video.mp4" media="only screen and (min-device-width: 568px)"></source>
+    <source src="video.iphone.mp4" media="only screen and (max-device-width: 568px)"></source>
 </video>
 ```
     
@@ -78,8 +78,8 @@ videos. You can combine them all together using the following code.
 
 ```html
 <video poster="poster.jpg" width="618" height="347" controls preload> 
-    <source src="video.mp4" media="only screen and (min-device-width: 960px)"></source> 
-    <source src="video.iphone.mp4" media="only screen and (max-device-width: 960px)"></source> 
+    <source src="video.mp4" media="only screen and (min-device-width: 568px)"></source> 
+    <source src="video.iphone.mp4" media="only screen and (max-device-width: 568px)"></source> 
     <source src="video.ogv"></source> 
 </video>
 ```
