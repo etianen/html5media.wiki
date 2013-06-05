@@ -54,7 +54,7 @@ As another example, the following code will only force the fallback for Internet
 
 ```js
 html5media.forceFallback = function(tagName, element) {
-    return $.browser.msie; // Use jQuery to detect Internet Explorer.
+    return return (/MSIE (\d+.\d+);/.test(navigator.userAgent));
 }
 ```
 
