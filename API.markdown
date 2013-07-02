@@ -59,8 +59,8 @@ html5media.forceFallback = function(tagName, element) {
 ```
 
 
-Dynamically generated script tags
----------------------------------
+Dynamically generated video and audio tags
+------------------------------------------
 
 Whenever you create dynamic &lt;video&gt; and &lt;audio&gt; tags using javascript, always call `html5media()`
 to create the fallback players for legacy browsers.
