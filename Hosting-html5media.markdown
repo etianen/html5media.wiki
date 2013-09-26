@@ -25,7 +25,7 @@ Hosting your own copy of html5media
 -----------------------------------
 
 If you'd rather just host everything yourself, no worries. It makes our life easier too,
-and places less strain on our servers. Simply [download html5media], and select a version from the `cdn/www` folder.
+and places less strain on our servers. Simply [download html5media], and select the latest version from the `cdn/www` folder.
 
 [download html5media]: https://github.com/etianen/html5media/archive/master.zip
 
