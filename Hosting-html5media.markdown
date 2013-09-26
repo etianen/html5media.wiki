@@ -25,10 +25,9 @@ Hosting your own copy of html5media
 -----------------------------------
 
 If you'd rather just host everything yourself, no worries. It makes our life easier too,
-and places less strain on our servers. You can download a pre-built copy of html5media
-from the [project downloads area].
+and places less strain on our servers. Simply [download html5media], and select a version from the `cdn/www` folder.
 
-[project downloads area]: https://github.com/etianen/html5media/downloads
+[download html5media]: https://github.com/etianen/html5media/archive/master.zip
 
 Just make sure that you keep all the html5media files together in their own directory,
 and everything should Just Work.
