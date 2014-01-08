@@ -130,7 +130,7 @@ page and add your working directory.
 **Step 3: Check your video encoding**
 
 Some MP4 files are a bit weird, and won't play properly on the web. You can generally fix this by re-encoding your video
-with [Miro video converter], using the **MP4** option.
+with [Miro video converter], using the **MP4** option. If you don't want to install any software, you could also try the online [MP4 Generator by Reloado](http://mp4generator.reloado.com/).
 
 
 **Step 4: Ask for help!**
