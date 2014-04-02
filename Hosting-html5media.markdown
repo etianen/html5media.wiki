@@ -17,7 +17,7 @@ warnings in some browsers. Don't worry, there's an alternative secure link for h
 that you can use instead.
 
 ```html
-<script src="https://html5media.appspot.com/1.1.6/html5media.min.js"></script>
+<script src="https://html5media.appspot.com/1.1.7/html5media.min.js"></script>
 ```
     
 
