@@ -13,11 +13,10 @@ Serving html5media over a secure connection
 -------------------------------------------
 
 If your page is being served over HTTPS, then linking to html5media will cause security
-warnings in some browsers. Don't worry, there's an alternative secure link for html5media
-that you can use instead.
+warnings in some browsers. Simply use the following embed code in your page:
 
 ```html
-<script src="https://html5media.appspot.com/1.1.7/html5media.min.js"></script>
+<script src="https://api.html5media.info/1.1.7/html5media.min.js"></script>
 ```
     
 
@@ -25,7 +24,7 @@ Hosting your own copy of html5media
 -----------------------------------
 
 If you'd rather just host everything yourself, no worries. It makes our life easier too,
-and places less strain on our servers. Simply [download html5media], and select the latest version from the `cdn/www` folder.
+and places less strain on our servers. Simply [download html5media], and select the latest version from the `dist` folder.
 
 [download html5media]: https://github.com/etianen/html5media/archive/master.zip
 
