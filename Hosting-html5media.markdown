@@ -16,7 +16,7 @@ If your page is being served over HTTPS, then linking to html5media will cause s
 warnings in some browsers. Simply use the following embed code in your page:
 
 ```html
-<script src="https://api.html5media.info/1.1.7/html5media.min.js"></script>
+<script src="https://api.html5media.info/1.1.8/html5media.min.js"></script>
 ```
     
 
