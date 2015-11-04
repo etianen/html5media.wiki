@@ -74,7 +74,7 @@ with [media.io] using the **MP3** option.
 
 Sometimes nothing works. It's okay, the html5media project has it's own mailing list, where a friendly
 developer will be happy to help you out. Just send an email to [html5media@googlegroups.com], and
-someone will get back to you as soon as possible.
+someone will get back to you as soon as possible.  Or post to the mailing list via the web UI: https://groups.google.com/forum/#!forum/html5media
 
 [html5media@googlegroups.com]: mailto:html5media@googlegroups.com
 
