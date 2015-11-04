@@ -34,7 +34,7 @@ You can then link to both the MP3 and the the OGG file using the code below.
 Forcing IE9 to use HTML5
 ------------------------
 
-Sometimes, Internet Explorer 9 will use the Flash fallback player, even though you want it to use the native HTML5 player. You can force IE9 to run in "edge" rendering mode, and use the native player, by adding the following meta tag to the &lt;head&gt; of your document.
+Sometimes, Internet Explorer 9 will use the Flash fallback player (flowplayer), even though you want it to use the native HTML5 player. You can force IE9 to run in "edge" rendering mode, and use the native player, by adding the following meta tag to the &lt;head&gt; of your document.
 
 ``` html
 <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
