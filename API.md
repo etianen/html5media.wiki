@@ -59,6 +59,17 @@ html5media.forceFallback = function(tagName, element) {
 ```
 
 
+Custom CSS class names for flash fallback
+-----------------------------------------
+
+Target the flash fallback player with custom CSS class names.
+
+``` js
+html5media.videoFallbackClass = "html5media-video-fallback";
+html5media.audioFallbackClass = "html5media-audio-fallback";
+```
+
+
 Dynamically generated video and audio tags
 ------------------------------------------
 
